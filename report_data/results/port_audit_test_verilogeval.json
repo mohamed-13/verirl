@@ -1,0 +1,1277 @@
+{
+ "B0_zeroshot": {
+  "run": "B0_zeroshot",
+  "samples": 152,
+  "passed": 10,
+  "port_ok": 9,
+  "width_only": 1,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.06578947368421052,
+  "strict_lower_bound": 0.05921052631578947,
+  "strict_upper_bound": 0.05921052631578947,
+  "examples": [
+   [
+    "Prob044_vectorgates",
+    [
+     "out_or_logical: 1->3"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.05921052631578947
+  },
+  "strict_comb_pass@1": 0.08536585365853659,
+  "strict_seq_pass@1": 0.02857142857142857,
+  "strict_solved_ids": [
+   "Prob007_wire",
+   "Prob020_mt2015_eq2",
+   "Prob025_reduction",
+   "Prob039_always_if",
+   "Prob043_vector5",
+   "Prob051_gates4",
+   "Prob058_alwaysblock2",
+   "Prob075_counter_2bc",
+   "Prob081_7458"
+  ]
+ },
+ "B0_nothink": {
+  "run": "B0_nothink",
+  "samples": 152,
+  "passed": 8,
+  "port_ok": 8,
+  "width_only": 0,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.05263157894736842,
+  "strict_lower_bound": 0.05263157894736842,
+  "strict_upper_bound": 0.05263157894736842,
+  "examples": [],
+  "strict_pass_at_k": {
+   "1": 0.05263157894736842
+  },
+  "strict_comb_pass@1": 0.08536585365853659,
+  "strict_seq_pass@1": 0.014285714285714285,
+  "strict_solved_ids": [
+   "Prob015_vector1",
+   "Prob020_mt2015_eq2",
+   "Prob043_vector5",
+   "Prob051_gates4",
+   "Prob063_review2015_shiftcount",
+   "Prob081_7458",
+   "Prob123_bugs_addsubz",
+   "Prob132_always_if2"
+  ]
+ },
+ "B1_fewshot": {
+  "run": "B1_fewshot",
+  "samples": 152,
+  "passed": 20,
+  "port_ok": 17,
+  "width_only": 2,
+  "other_mismatch": 1,
+  "unparsed": 0,
+  "pass_rate": 0.13157894736842105,
+  "strict_lower_bound": 0.1118421052631579,
+  "strict_upper_bound": 0.1118421052631579,
+  "examples": [
+   [
+    "Prob018_mux256to1",
+    [
+     "out: 1->8"
+    ]
+   ],
+   [
+    "Prob059_wire4",
+    [
+     "w: 1->4",
+     "x: 1->4",
+     "y: 1->4"
+    ]
+   ],
+   [
+    "Prob090_circuit1",
+    [
+     "name/direction mismatch"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.1118421052631579
+  },
+  "strict_comb_pass@1": 0.1951219512195122,
+  "strict_seq_pass@1": 0.014285714285714285,
+  "strict_solved_ids": [
+   "Prob001_zero",
+   "Prob005_notgate",
+   "Prob007_wire",
+   "Prob008_m2014_q4h",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob019_m2014_q4f",
+   "Prob022_mux2to1",
+   "Prob025_reduction",
+   "Prob032_vector0",
+   "Prob049_m2014_q4b",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob077_wire_decl"
+  ]
+ },
+ "B2_passk": {
+  "run": "B2_passk",
+  "samples": 9728,
+  "passed": 578,
+  "port_ok": 544,
+  "width_only": 24,
+  "other_mismatch": 9,
+  "unparsed": 1,
+  "pass_rate": 0.059416118421052634,
+  "strict_lower_bound": 0.05592105263157895,
+  "strict_upper_bound": 0.05602384868421053,
+  "examples": [
+   [
+    "Prob002_m2014_q4i",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob003_step_one",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob018_mux256to1",
+    [
+     "out: 1->8"
+    ]
+   ],
+   [
+    "Prob025_reduction",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob031_dff",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob031_dff",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob031_dff",
+    [
+     "name/direction mismatch"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.05592105263157895,
+   "2": 0.09874621449456976,
+   "4": 0.16064516998803205,
+   "8": 0.23711016101500676,
+   "16": 0.3211431700557437,
+   "32": 0.4094874884241895,
+   "64": 0.4934210526315789
+  },
+  "strict_comb_pass@1": 0.08879573170731707,
+  "strict_seq_pass@1": 0.017410714285714286,
+  "strict_solved_ids": [
+   "Prob002_m2014_q4i",
+   "Prob003_step_one",
+   "Prob004_vector2",
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob008_m2014_q4h",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob012_xnorgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob019_m2014_q4f",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob027_fadd",
+   "Prob028_m2014_q4a",
+   "Prob029_m2014_q4g",
+   "Prob030_popcount255",
+   "Prob031_dff",
+   "Prob032_vector0",
+   "Prob033_ece241_2014_q1c",
+   "Prob035_count1to10",
+   "Prob036_ringer",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob043_vector5",
+   "Prob045_edgedetect2",
+   "Prob047_dff8ar",
+   "Prob048_m2014_q4c",
+   "Prob049_m2014_q4b",
+   "Prob050_kmap1",
+   "Prob051_gates4",
+   "Prob052_gates100",
+   "Prob053_m2014_q4d",
+   "Prob055_conditional",
+   "Prob056_ece241_2013_q7",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob060_m2014_q4k",
+   "Prob063_review2015_shiftcount",
+   "Prob065_7420",
+   "Prob069_truthtable1",
+   "Prob072_thermostat",
+   "Prob075_counter_2bc",
+   "Prob076_always_case",
+   "Prob077_wire_decl",
+   "Prob078_dualedge",
+   "Prob081_7458",
+   "Prob083_mt2015_q4b",
+   "Prob085_shift4",
+   "Prob087_gates",
+   "Prob090_circuit1",
+   "Prob097_mux9to1v",
+   "Prob098_circuit7",
+   "Prob101_circuit4",
+   "Prob110_fsm2",
+   "Prob112_always_case2",
+   "Prob114_bugs_case",
+   "Prob122_kmap4",
+   "Prob123_bugs_addsubz",
+   "Prob127_lemmings1",
+   "Prob132_always_if2",
+   "Prob145_circuit8"
+  ]
+ },
+ "B3_repair": {
+  "run": "B3_repair",
+  "samples": 152,
+  "passed": 13,
+  "port_ok": 12,
+  "width_only": 1,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.08552631578947369,
+  "strict_lower_bound": 0.07894736842105263,
+  "strict_upper_bound": 0.07894736842105263,
+  "examples": [
+   [
+    "Prob044_vectorgates",
+    [
+     "out_or_logical: 1->3"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.07894736842105263
+  },
+  "strict_comb_pass@1": 0.12195121951219512,
+  "strict_seq_pass@1": 0.02857142857142857,
+  "strict_solved_ids": [
+   "Prob007_wire",
+   "Prob014_andgate",
+   "Prob020_mt2015_eq2",
+   "Prob025_reduction",
+   "Prob039_always_if",
+   "Prob043_vector5",
+   "Prob051_gates4",
+   "Prob058_alwaysblock2",
+   "Prob069_truthtable1",
+   "Prob075_counter_2bc",
+   "Prob076_always_case",
+   "Prob081_7458"
+  ]
+ },
+ "B5_rft_test": {
+  "run": "B5_rft_test",
+  "samples": 152,
+  "passed": 22,
+  "port_ok": 21,
+  "width_only": 1,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.14473684210526316,
+  "strict_lower_bound": 0.13815789473684212,
+  "strict_upper_bound": 0.13815789473684212,
+  "examples": [
+   [
+    "Prob044_vectorgates",
+    [
+     "out_or_logical: 1->3"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.13815789473684212
+  },
+  "strict_comb_pass@1": 0.2073170731707317,
+  "strict_seq_pass@1": 0.05714285714285714,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob015_vector1",
+   "Prob020_mt2015_eq2",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob030_popcount255",
+   "Prob032_vector0",
+   "Prob039_always_if",
+   "Prob047_dff8ar",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob063_review2015_shiftcount",
+   "Prob076_always_case",
+   "Prob110_fsm2",
+   "Prob123_bugs_addsubz"
+  ]
+ },
+ "R0_test": {
+  "run": "R0_test",
+  "samples": 152,
+  "passed": 36,
+  "port_ok": 35,
+  "width_only": 1,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.23684210526315788,
+  "strict_lower_bound": 0.23026315789473684,
+  "strict_upper_bound": 0.23026315789473684,
+  "examples": [
+   [
+    "Prob052_gates100",
+    [
+     "out_and: 1->100",
+     "out_or: 1->100",
+     "out_xor: 1->100"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.23026315789473684
+  },
+  "strict_comb_pass@1": 0.3170731707317073,
+  "strict_seq_pass@1": 0.12857142857142856,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob030_popcount255",
+   "Prob032_vector0",
+   "Prob035_count1to10",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob072_thermostat",
+   "Prob081_7458",
+   "Prob097_mux9to1v",
+   "Prob107_fsm1s",
+   "Prob111_fsm2s",
+   "Prob114_bugs_case"
+  ]
+ },
+ "R0_s1_test": {
+  "run": "R0_s1_test",
+  "samples": 152,
+  "passed": 41,
+  "port_ok": 40,
+  "width_only": 0,
+  "other_mismatch": 1,
+  "unparsed": 0,
+  "pass_rate": 0.26973684210526316,
+  "strict_lower_bound": 0.2631578947368421,
+  "strict_upper_bound": 0.2631578947368421,
+  "examples": [
+   [
+    "Prob016_m2014_q4j",
+    [
+     "name/direction mismatch"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.2631578947368421
+  },
+  "strict_comb_pass@1": 0.4024390243902439,
+  "strict_seq_pass@1": 0.1,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob027_fadd",
+   "Prob028_m2014_q4a",
+   "Prob030_popcount255",
+   "Prob032_vector0",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob043_vector5",
+   "Prob045_edgedetect2",
+   "Prob051_gates4",
+   "Prob052_gates100",
+   "Prob055_conditional",
+   "Prob059_wire4",
+   "Prob063_review2015_shiftcount",
+   "Prob065_7420",
+   "Prob071_always_casez",
+   "Prob073_dff16e",
+   "Prob077_wire_decl",
+   "Prob081_7458",
+   "Prob097_mux9to1v",
+   "Prob114_bugs_case",
+   "Prob123_bugs_addsubz"
+  ]
+ },
+ "R0_s2_test": {
+  "run": "R0_s2_test",
+  "samples": 152,
+  "passed": 42,
+  "port_ok": 39,
+  "width_only": 3,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.27631578947368424,
+  "strict_lower_bound": 0.2565789473684211,
+  "strict_upper_bound": 0.2565789473684211,
+  "examples": [
+   [
+    "Prob018_mux256to1",
+    [
+     "out: 1->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob052_gates100",
+    [
+     "out_and: 1->100",
+     "out_or: 1->100",
+     "out_xor: 1->100"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.2565789473684211
+  },
+  "strict_comb_pass@1": 0.34146341463414637,
+  "strict_seq_pass@1": 0.15714285714285714,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob017_mux2to1v",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob028_m2014_q4a",
+   "Prob031_dff",
+   "Prob032_vector0",
+   "Prob033_ece241_2014_q1c",
+   "Prob035_count1to10",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob043_vector5",
+   "Prob045_edgedetect2",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob059_wire4",
+   "Prob065_7420",
+   "Prob073_dff16e",
+   "Prob076_always_case",
+   "Prob077_wire_decl",
+   "Prob081_7458",
+   "Prob083_mt2015_q4b",
+   "Prob105_rotate100",
+   "Prob107_fsm1s",
+   "Prob114_bugs_case"
+  ]
+ },
+ "E1_partial_test": {
+  "run": "E1_partial_test",
+  "samples": 152,
+  "passed": 38,
+  "port_ok": 19,
+  "width_only": 19,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.25,
+  "strict_lower_bound": 0.125,
+  "strict_upper_bound": 0.125,
+  "examples": [
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob017_mux2to1v",
+    [
+     "sel: 1->100"
+    ]
+   ],
+   [
+    "Prob024_hadd",
+    [
+     "a: 1->2",
+     "b: 1->2",
+     "sum: 1->2"
+    ]
+   ],
+   [
+    "Prob026_alwaysblock1",
+    [
+     "a: 1->2",
+     "b: 1->2"
+    ]
+   ],
+   [
+    "Prob032_vector0",
+    [
+     "o2: 1->3",
+     "o1: 1->3",
+     "o0: 1->3"
+    ]
+   ],
+   [
+    "Prob035_count1to10",
+    [
+     "clk: 1->4",
+     "reset: 1->4"
+    ]
+   ],
+   [
+    "Prob037_review2015_count1k",
+    [
+     "clk: 1->10",
+     "reset: 1->10"
+    ]
+   ],
+   [
+    "Prob038_count15",
+    [
+     "clk: 1->4",
+     "reset: 1->4"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.125
+  },
+  "strict_comb_pass@1": 0.21951219512195122,
+  "strict_seq_pass@1": 0.014285714285714285,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob012_xnorgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob016_m2014_q4j",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob025_reduction",
+   "Prob039_always_if",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob071_always_casez",
+   "Prob076_always_case",
+   "Prob097_mux9to1v",
+   "Prob114_bugs_case"
+  ]
+ },
+ "E1_partial_s1_test": {
+  "run": "E1_partial_s1_test",
+  "samples": 152,
+  "passed": 42,
+  "port_ok": 24,
+  "width_only": 18,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.27631578947368424,
+  "strict_lower_bound": 0.15789473684210525,
+  "strict_upper_bound": 0.15789473684210525,
+  "examples": [
+   [
+    "Prob008_m2014_q4h",
+    [
+     "in: 1->2",
+     "out: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2",
+     "z: 1->2"
+    ]
+   ],
+   [
+    "Prob018_mux256to1",
+    [
+     "out: 1->8"
+    ]
+   ],
+   [
+    "Prob022_mux2to1",
+    [
+     "a: 1->2",
+     "b: 1->2",
+     "sel: 1->2"
+    ]
+   ],
+   [
+    "Prob024_hadd",
+    [
+     "a: 1->2",
+     "b: 1->2",
+     "sum: 1->2"
+    ]
+   ],
+   [
+    "Prob026_alwaysblock1",
+    [
+     "a: 1->2",
+     "b: 1->2",
+     "out_assign: 1->2"
+    ]
+   ],
+   [
+    "Prob027_fadd",
+    [
+     "a: 1->2",
+     "b: 1->2",
+     "cin: 1->2"
+    ]
+   ],
+   [
+    "Prob028_m2014_q4a",
+    [
+     "d: 1->2",
+     "q: 1->2"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.15789473684210525
+  },
+  "strict_comb_pass@1": 0.2073170731707317,
+  "strict_seq_pass@1": 0.1,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob011_norgate",
+   "Prob014_andgate",
+   "Prob016_m2014_q4j",
+   "Prob017_mux2to1v",
+   "Prob020_mt2015_eq2",
+   "Prob025_reduction",
+   "Prob032_vector0",
+   "Prob035_count1to10",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob043_vector5",
+   "Prob048_m2014_q4c",
+   "Prob058_alwaysblock2",
+   "Prob071_always_casez",
+   "Prob076_always_case",
+   "Prob097_mux9to1v",
+   "Prob132_always_if2"
+  ]
+ },
+ "E1_partial_s2_test": {
+  "run": "E1_partial_s2_test",
+  "samples": 152,
+  "passed": 35,
+  "port_ok": 33,
+  "width_only": 2,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.23026315789473684,
+  "strict_lower_bound": 0.21710526315789475,
+  "strict_upper_bound": 0.21710526315789475,
+  "examples": [
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob044_vectorgates",
+    [
+     "out_or_logical: 1->3"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.21710526315789475
+  },
+  "strict_comb_pass@1": 0.3048780487804878,
+  "strict_seq_pass@1": 0.11428571428571428,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob016_m2014_q4j",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob019_m2014_q4f",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob027_fadd",
+   "Prob032_vector0",
+   "Prob035_count1to10",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob048_m2014_q4c",
+   "Prob052_gates100",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob080_timer",
+   "Prob112_always_case2",
+   "Prob114_bugs_case",
+   "Prob132_always_if2"
+  ]
+ },
+ "E1_compile_test": {
+  "run": "E1_compile_test",
+  "samples": 152,
+  "passed": 31,
+  "port_ok": 30,
+  "width_only": 1,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.20394736842105263,
+  "strict_lower_bound": 0.19736842105263158,
+  "strict_upper_bound": 0.19736842105263158,
+  "examples": [
+   [
+    "Prob044_vectorgates",
+    [
+     "out_or_logical: 1->3"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.19736842105263158
+  },
+  "strict_comb_pass@1": 0.32926829268292684,
+  "strict_seq_pass@1": 0.04285714285714286,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob027_fadd",
+   "Prob028_m2014_q4a",
+   "Prob030_popcount255",
+   "Prob032_vector0",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob043_vector5",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob052_gates100",
+   "Prob055_conditional",
+   "Prob059_wire4",
+   "Prob076_always_case",
+   "Prob105_rotate100",
+   "Prob114_bugs_case"
+  ]
+ },
+ "E2_curriculum_test": {
+  "run": "E2_curriculum_test",
+  "samples": 152,
+  "passed": 34,
+  "port_ok": 29,
+  "width_only": 4,
+  "other_mismatch": 1,
+  "unparsed": 0,
+  "pass_rate": 0.2236842105263158,
+  "strict_lower_bound": 0.19078947368421054,
+  "strict_upper_bound": 0.19078947368421054,
+  "examples": [
+   [
+    "Prob016_m2014_q4j",
+    [
+     "name/direction mismatch"
+    ]
+   ],
+   [
+    "Prob018_mux256to1",
+    [
+     "out: 1->8"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob058_alwaysblock2",
+    [
+     "out_always_ff: 1->2"
+    ]
+   ],
+   [
+    "Prob083_mt2015_q4b",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.19078947368421054
+  },
+  "strict_comb_pass@1": 0.35365853658536583,
+  "strict_seq_pass@1": 0.0,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob012_xnorgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob017_mux2to1v",
+   "Prob019_m2014_q4f",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob027_fadd",
+   "Prob032_vector0",
+   "Prob039_always_if",
+   "Prob052_gates100",
+   "Prob055_conditional",
+   "Prob059_wire4",
+   "Prob076_always_case",
+   "Prob077_wire_decl",
+   "Prob081_7458",
+   "Prob087_gates",
+   "Prob090_circuit1",
+   "Prob114_bugs_case"
+  ]
+ },
+ "E3_filtered_test": {
+  "run": "E3_filtered_test",
+  "samples": 152,
+  "passed": 33,
+  "port_ok": 31,
+  "width_only": 2,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.21710526315789475,
+  "strict_lower_bound": 0.20394736842105263,
+  "strict_upper_bound": 0.20394736842105263,
+  "examples": [
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob052_gates100",
+    [
+     "out_and: 1->100",
+     "out_or: 1->100",
+     "out_xor: 1->100"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.20394736842105263
+  },
+  "strict_comb_pass@1": 0.32926829268292684,
+  "strict_seq_pass@1": 0.05714285714285714,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob032_vector0",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob041_dff8r",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob076_always_case",
+   "Prob081_7458",
+   "Prob097_mux9to1v",
+   "Prob114_bugs_case",
+   "Prob132_always_if2"
+  ]
+ },
+ "R0_passk": {
+  "run": "R0_passk",
+  "samples": 9728,
+  "passed": 2391,
+  "port_ok": 2293,
+  "width_only": 98,
+  "other_mismatch": 0,
+  "unparsed": 0,
+  "pass_rate": 0.24578536184210525,
+  "strict_lower_bound": 0.23571134868421054,
+  "strict_upper_bound": 0.23571134868421054,
+  "examples": [
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ],
+   [
+    "Prob030_popcount255",
+    [
+     "in: 255->256"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.23571134868421054,
+   "2": 0.26448934837092736,
+   "4": 0.28681431815259983,
+   "8": 0.30248954599782857,
+   "16": 0.3135889876661428,
+   "32": 0.32019990913384416,
+   "64": 0.3223684210526316
+  },
+  "strict_comb_pass@1": 0.3353658536585366,
+  "strict_seq_pass@1": 0.11897321428571428,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob015_vector1",
+   "Prob016_m2014_q4j",
+   "Prob017_mux2to1v",
+   "Prob018_mux256to1",
+   "Prob020_mt2015_eq2",
+   "Prob021_mux256to1v",
+   "Prob022_mux2to1",
+   "Prob023_vector100r",
+   "Prob024_hadd",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob028_m2014_q4a",
+   "Prob030_popcount255",
+   "Prob032_vector0",
+   "Prob035_count1to10",
+   "Prob037_review2015_count1k",
+   "Prob038_count15",
+   "Prob039_always_if",
+   "Prob040_count10",
+   "Prob041_dff8r",
+   "Prob043_vector5",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob058_alwaysblock2",
+   "Prob059_wire4",
+   "Prob065_7420",
+   "Prob067_countslow",
+   "Prob072_thermostat",
+   "Prob073_dff16e",
+   "Prob076_always_case",
+   "Prob077_wire_decl",
+   "Prob081_7458",
+   "Prob083_mt2015_q4b",
+   "Prob090_circuit1",
+   "Prob097_mux9to1v",
+   "Prob107_fsm1s",
+   "Prob111_fsm2s",
+   "Prob114_bugs_case",
+   "Prob123_bugs_addsubz",
+   "Prob132_always_if2"
+  ]
+ },
+ "E1_partial_passk": {
+  "run": "E1_partial_passk",
+  "samples": 9728,
+  "passed": 2311,
+  "port_ok": 1024,
+  "width_only": 1263,
+  "other_mismatch": 24,
+  "unparsed": 0,
+  "pass_rate": 0.23756167763157895,
+  "strict_lower_bound": 0.10526315789473684,
+  "strict_upper_bound": 0.10526315789473684,
+  "examples": [
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ],
+   [
+    "Prob010_mt2015_q4a",
+    [
+     "x: 1->2",
+     "y: 1->2"
+    ]
+   ]
+  ],
+  "strict_pass_at_k": {
+   "1": 0.10526315789473684,
+   "2": 0.1280186142439432,
+   "4": 0.14706401779170294,
+   "8": 0.15743007489938765,
+   "16": 0.16332800457127683,
+   "32": 0.16868931196071116,
+   "64": 0.17105263157894737
+  },
+  "strict_comb_pass@1": 0.1911204268292683,
+  "strict_seq_pass@1": 0.0046875,
+  "strict_solved_ids": [
+   "Prob005_notgate",
+   "Prob006_vectorr",
+   "Prob007_wire",
+   "Prob009_popcount3",
+   "Prob010_mt2015_q4a",
+   "Prob011_norgate",
+   "Prob012_xnorgate",
+   "Prob013_m2014_q4e",
+   "Prob014_andgate",
+   "Prob016_m2014_q4j",
+   "Prob020_mt2015_eq2",
+   "Prob022_mux2to1",
+   "Prob025_reduction",
+   "Prob026_alwaysblock1",
+   "Prob029_m2014_q4g",
+   "Prob039_always_if",
+   "Prob048_m2014_q4c",
+   "Prob051_gates4",
+   "Prob055_conditional",
+   "Prob071_always_casez",
+   "Prob076_always_case",
+   "Prob083_mt2015_q4b",
+   "Prob087_gates",
+   "Prob090_circuit1",
+   "Prob097_mux9to1v",
+   "Prob114_bugs_case"
+  ]
+ }
+}

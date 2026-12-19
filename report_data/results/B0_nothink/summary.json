@@ -1,0 +1,28 @@
+{
+  "run_name": "B0_nothink",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 0,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.05263157894736842,
+  "comb_pass@1": 0.08536585365853659,
+  "seq_pass@1": 0.014285714285714285,
+  "compile_rate": 0.3355263157894737,
+  "format_rate": 0.019736842105263157,
+  "cheat_flag_rate": 0.02631578947368421,
+  "truncated_rate": 0.07894736842105263,
+  "mean_tokens": 239.94078947368422,
+  "status_counts": {
+    "fail": 43,
+    "compile_error": 89,
+    "pass": 8,
+    "no_code": 12
+  },
+  "gen_seconds": 29.9
+}

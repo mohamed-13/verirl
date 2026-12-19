@@ -1,0 +1,28 @@
+{
+  "run_name": "B0_zeroshot",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.06578947368421052,
+  "comb_pass@1": 0.0975609756097561,
+  "seq_pass@1": 0.02857142857142857,
+  "compile_rate": 0.4078947368421053,
+  "format_rate": 0.006578947368421052,
+  "cheat_flag_rate": 0.05921052631578947,
+  "truncated_rate": 0.06578947368421052,
+  "mean_tokens": 357.4407894736842,
+  "status_counts": {
+    "fail": 52,
+    "compile_error": 81,
+    "pass": 10,
+    "no_code": 9
+  },
+  "gen_seconds": 36.0
+}

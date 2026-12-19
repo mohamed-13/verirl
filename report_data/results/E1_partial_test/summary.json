@@ -1,0 +1,28 @@
+{
+  "run_name": "E1_partial_test",
+  "model": "$SCRATCH/verirl_merged/E1_partial",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.25,
+  "comb_pass@1": 0.3780487804878049,
+  "seq_pass@1": 0.1,
+  "compile_rate": 0.8026315789473684,
+  "format_rate": 0.0,
+  "cheat_flag_rate": 0.006578947368421052,
+  "truncated_rate": 0.10526315789473684,
+  "mean_tokens": 290.3421052631579,
+  "status_counts": {
+    "fail": 84,
+    "pass": 38,
+    "compile_error": 14,
+    "no_code": 16
+  },
+  "gen_seconds": 33.9
+}

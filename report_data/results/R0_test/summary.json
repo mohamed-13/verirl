@@ -1,0 +1,28 @@
+{
+  "run_name": "R0_test",
+  "model": "$SCRATCH/verirl_merged/R0",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.23684210526315788,
+  "comb_pass@1": 0.32926829268292684,
+  "seq_pass@1": 0.12857142857142856,
+  "compile_rate": 0.8486842105263158,
+  "format_rate": 0.0,
+  "cheat_flag_rate": 0.006578947368421052,
+  "truncated_rate": 0.006578947368421052,
+  "mean_tokens": 160.83552631578948,
+  "status_counts": {
+    "fail": 93,
+    "pass": 36,
+    "compile_error": 22,
+    "no_code": 1
+  },
+  "gen_seconds": 26.0
+}

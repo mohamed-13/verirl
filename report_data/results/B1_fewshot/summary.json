@@ -1,0 +1,28 @@
+{
+  "run_name": "B1_fewshot",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": true,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.13157894736842105,
+  "comb_pass@1": 0.23170731707317074,
+  "seq_pass@1": 0.014285714285714285,
+  "compile_rate": 0.5328947368421053,
+  "format_rate": 0.8289473684210527,
+  "cheat_flag_rate": 0.013157894736842105,
+  "truncated_rate": 0.14473684210526316,
+  "mean_tokens": 349.25657894736844,
+  "status_counts": {
+    "pass": 20,
+    "fail": 61,
+    "compile_error": 63,
+    "no_code": 8
+  },
+  "gen_seconds": 42.6
+}

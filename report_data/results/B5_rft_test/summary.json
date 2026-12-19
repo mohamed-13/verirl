@@ -1,0 +1,28 @@
+{
+  "run_name": "B5_rft_test",
+  "model": "$SCRATCH/verirl_merged/B5_rft",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.14473684210526316,
+  "comb_pass@1": 0.21951219512195122,
+  "seq_pass@1": 0.05714285714285714,
+  "compile_rate": 0.5855263157894737,
+  "format_rate": 0.0,
+  "cheat_flag_rate": 0.05921052631578947,
+  "truncated_rate": 0.06578947368421052,
+  "mean_tokens": 274.2171052631579,
+  "status_counts": {
+    "compile_error": 53,
+    "pass": 22,
+    "fail": 67,
+    "no_code": 10
+  },
+  "gen_seconds": 32.2
+}

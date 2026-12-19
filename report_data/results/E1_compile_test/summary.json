@@ -1,0 +1,28 @@
+{
+  "run_name": "E1_compile_test",
+  "model": "$SCRATCH/verirl_merged/E1_compile",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 0,
+  "strict": false,
+  "pass@1": 0.20394736842105263,
+  "comb_pass@1": 0.34146341463414637,
+  "seq_pass@1": 0.04285714285714286,
+  "compile_rate": 0.9210526315789473,
+  "format_rate": 0.0,
+  "cheat_flag_rate": 0.0,
+  "truncated_rate": 0.019736842105263157,
+  "mean_tokens": 192.01315789473685,
+  "status_counts": {
+    "fail": 109,
+    "pass": 31,
+    "compile_error": 9,
+    "no_code": 3
+  },
+  "gen_seconds": 27.4
+}

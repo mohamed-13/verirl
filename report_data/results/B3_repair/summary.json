@@ -1,0 +1,28 @@
+{
+  "run_name": "B3_repair",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "adapter": null,
+  "data": "test_verilogeval.jsonl",
+  "n_problems": 152,
+  "n": 1,
+  "temperature": 0.0,
+  "think": 1,
+  "fewshot": false,
+  "repair_rounds": 2,
+  "strict": false,
+  "pass@1": 0.08552631578947369,
+  "comb_pass@1": 0.13414634146341464,
+  "seq_pass@1": 0.02857142857142857,
+  "compile_rate": 0.5,
+  "format_rate": 0.006578947368421052,
+  "cheat_flag_rate": 0.1513157894736842,
+  "truncated_rate": 0.06578947368421052,
+  "mean_tokens": 357.4407894736842,
+  "status_counts": {
+    "compile_error": 65,
+    "fail": 63,
+    "pass": 13,
+    "no_code": 11
+  },
+  "gen_seconds": 35.9
+}

@@ -1,0 +1,35 @@
+{
+  "n_train": 3000,
+  "n_train_unique": 616,
+  "n_val": 61,
+  "n_test": 156,
+  "test_sequential": 73,
+  "train_by_family": {
+    "satcnt": 166,
+    "alu": 167,
+    "shifter": 167,
+    "popcount": 167,
+    "prienc": 166,
+    "counter": 167,
+    "addsub": 167,
+    "register": 166,
+    "compare": 166,
+    "shiftreg": 167,
+    "mux": 167,
+    "bitops": 166,
+    "seqdet": 167,
+    "tick": 167,
+    "parity": 167,
+    "decoder": 167,
+    "accum": 167,
+    "edge": 166
+  },
+  "train_by_difficulty": {
+    "3": 667,
+    "2": 1333,
+    "1": 1000
+  },
+  "ngram8_overlap_max": 0.10416666666666667,
+  "ngram8_overlap_mean": 0.028995721252798312,
+  "n_templates_over_20pct": 0
+}
